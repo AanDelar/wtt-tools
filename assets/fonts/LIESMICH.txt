@@ -1,0 +1,3 @@
+Poppins, Copyright Indian Type Foundry, SIL Open Font License 1.1 (siehe OFL.txt).
+Hier als WOFF2 (Latin-Teilmenge) selbst gehostet, umgewandelt aus den Originaldateien.
+Quelle der Lizenzdatei: https://github.com/itfoundry/Poppins (OFL.txt).
